@@ -1,0 +1,126 @@
+{
+ "n_train": 31966,
+ "n_test": 4109,
+ "extreme_test_n": 1088,
+ "estimated_noise_quality_lt_0.5": 0.1496590127009948,
+ "real_data": {
+  "W0_baseline": {
+   "full": {
+    "macro_f1": 0.79,
+    "accuracy": 0.8408,
+    "auc": 0.9093,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.8654,
+    "accuracy": 0.9127,
+    "auc": 0.9515,
+    "n": 1088
+   }
+  },
+  "W1_weight": {
+   "full": {
+    "macro_f1": 0.7782,
+    "accuracy": 0.8333,
+    "auc": 0.9011,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.8503,
+    "accuracy": 0.9044,
+    "auc": 0.9446,
+    "n": 1088
+   }
+  },
+  "W2_drop10": {
+   "full": {
+    "macro_f1": 0.7483,
+    "accuracy": 0.8197,
+    "auc": 0.895,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.8293,
+    "accuracy": 0.8952,
+    "auc": 0.9406,
+    "n": 1088
+   }
+  },
+  "W2_drop20": {
+   "full": {
+    "macro_f1": 0.6966,
+    "accuracy": 0.7951,
+    "auc": 0.8835,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.7956,
+    "accuracy": 0.8814,
+    "auc": 0.931,
+    "n": 1088
+   }
+  },
+  "W3_relabel": {
+   "full": {
+    "macro_f1": 0.7662,
+    "accuracy": 0.8294,
+    "auc": 0.8985,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.8395,
+    "accuracy": 0.9007,
+    "auc": 0.9429,
+    "n": 1088
+   }
+  },
+  "W4_smooth": {
+   "full": {
+    "macro_f1": 0.7931,
+    "accuracy": 0.8433,
+    "auc": 0.9103,
+    "n": 4109
+   },
+   "extreme": {
+    "macro_f1": 0.8698,
+    "accuracy": 0.9154,
+    "auc": 0.9525,
+    "n": 1088
+   }
+  }
+ },
+ "simulated": {
+  "clean_upper": {
+   "macro_f1": 0.7064,
+   "accuracy": 0.8427,
+   "auc": 0.9411,
+   "n": 2518
+  },
+  "noisy_baseline": {
+   "macro_f1": 0.7362,
+   "accuracy": 0.8523,
+   "auc": 0.9195,
+   "n": 2518
+  },
+  "denoise_weight": {
+   "macro_f1": 0.7709,
+   "accuracy": 0.8634,
+   "auc": 0.9218,
+   "n": 2518
+  },
+  "denoise_drop20": {
+   "macro_f1": 0.5587,
+   "accuracy": 0.7959,
+   "auc": 0.9138,
+   "n": 2518
+  },
+  "denoise_relabel": {
+   "macro_f1": 0.6388,
+   "accuracy": 0.8181,
+   "auc": 0.9161,
+   "n": 2518
+  }
+ },
+ "recovery_ratio_weight": null,
+ "sim_noise_injected": 0.2
+}
